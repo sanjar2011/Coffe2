@@ -1,0 +1,126 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #e5e5e5;
+}
+
+.content {
+    display: flex;
+    text-align: center;
+  width: 1440px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.hd {
+&_nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+&_logo {
+    width: 236px;
+    height: 26px;
+}
+&_menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 33px;
+}
+
+&__link {
+    font-family: "Barlow";
+    font-style: normal;
+    font-weight: 700px;
+    font-size: 12px;
+    line-height: 15px;
+    letter-spacing: 0.9px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+}
+li {
+    list-style: none;
+}
+.na {
+    background-color: aqua;
+    background-image: url(../assent/Bitmap\ \(2\).png);
+   width: 1280px;
+    height: 600px;
+    display: flex;
+   flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.wi {
+display: block;
+width: 500px;
+height: 145px;
+font-weight: 900;
+font-size: 72px;
+line-height: 72px;
+color: #FEFCF7;
+}
+.le {
+font-weight: 400;
+font-size: 16px;
+line-height: 26px;
+display: block;
+width: 500px;
+color: #FEFCF7;
+}
+.bl{
+background-color: aqua;
+width: 217px;
+height: 56px;
+left: 165px;
+top: 541px;
+
+
+}
+
+.services {
+    position: relative;
+}
+.services__cards {
+display: flex;
+justify-content: center;
+align-items: center;
+position: absolute;
+top: -300px;
+left: 150px;
+}
+.card {
+
+
+&__card {
+    width: 400px;
+    height: 310px;
+    border-radius: 10px;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+}
+
+
+&__text {
+    color: #7D7987;
+    width: 200px;
+}
+}
+.collection {
+    
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-size: 200px;
+  background: -webkit-linear-gradient(#333, #eee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
