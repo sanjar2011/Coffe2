@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: unset;
+}
+
+section,
+header {
+  width: 100%;
+}
+
+.container {
+  width: 1280px;
+  margin: 0 auto;
+  padding: 40px 85px;
+}
+
+
+%btn-design {
+width: 217px;
+height: 56px;
+font-family: 'Fraunces';
+font-style: normal;
+font-weight: 900;
+font-size: 18px;
+line-height: 25px;
+/* identical to box height, or 139% */
+text-align: center;
+background-color: #66D2CF;
+color: #FEFCF7;
+
+
+
+}

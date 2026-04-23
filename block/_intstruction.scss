@@ -1,0 +1,93 @@
+.intstruction {
+    width: 100%;
+    padding-top: 200px;
+    &__container {
+        position: relative;
+        z-index: 1;
+        width: 1200px;
+        display: flex;
+        align-items: start;
+        justify-content: start;
+        flex-direction: column;
+        gap: 50px;
+    }
+    &__card {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    &__img {
+        position: relative;
+        z-index: 1;
+    }
+    &__img1 {
+        position: absolute;
+        z-index: 2;
+        top: 113px;
+    }
+    &__img2 {
+        position: absolute;
+        z-index: 2;
+        top:  113px;
+        left: 450px;
+    }
+    &__img3 {
+        position: absolute;
+        z-index: 2;
+        top: 113px;
+        left: 820px;
+    }
+    &__cards {
+        display: flex;
+        align-items: start;
+        justify-content: start;
+        gap: 30px;
+    }
+
+
+&__card__number {
+
+height: 72px;
+left: 0%;
+right: 68.42%;
+top: calc(50% - 72px/2 - 141.5px);
+
+font-family: 'Fraunces 9pt';
+font-style: normal;
+font-weight: 900;
+font-size: 72px;
+line-height: 72px;
+
+color: #FDD6BA;
+
+
+}
+&__btn {
+    @extend %btn-design;
+
+}
+&__card__title {
+font-family: 'Fraunces';
+font-style: normal;
+font-weight: 900;
+font-size: 32px;
+line-height: 36px;
+/* or 112% */
+
+color: #333D4B;
+
+
+}
+&__card__text {
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 26px;
+/* or 162% */
+
+color: #333D4B;
+
+
+}
+}

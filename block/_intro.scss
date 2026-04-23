@@ -1,0 +1,39 @@
+.intro{
+    &__container {
+        background-image: url(../assent/Bitmap\ \(3\).png);
+        height: 600px;
+        background-repeat: no-repeat;
+        justify-content: center;
+        display: flex;
+        flex-direction: column;
+        gap: 56px;
+    }
+    &__title {
+font-family: 'Fraunces';
+font-style: normal;
+font-weight: 900;
+font-size: 72px;
+line-height: 72px;
+/* or 100% */
+
+color: #FEFCF7;
+
+
+    }
+    &__text {
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 26px;
+width: 445px;
+color: #FEFCF7;
+
+mix-blend-mode: normal;
+opacity: 0.8;
+
+    }
+    &__btn {
+        @extend %btn-design;
+    }
+}

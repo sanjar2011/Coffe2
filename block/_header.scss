@@ -1,0 +1,28 @@
+.header {
+    &__container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    &__menu {
+        display: flex;
+        gap: 45px;
+    }
+    &__link {
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height, or 125% */
+letter-spacing: 0.923077px;
+text-transform: uppercase;
+
+color: #83888F;
+
+
+    }
+    &__link:hover {
+        color: black;
+    }
+}
